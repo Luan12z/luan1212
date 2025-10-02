@@ -1,0 +1,131 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Fonte principal */
+  body {
+    font-family: 'Open Dyslexic', Arial, sans-serif;
+    font-size: 18px; /* tamanho maior para melhor leitura */
+    line-height: 1.8; /* espaçamento entre linhas */
+    background-color: #000000; /* fundo preto */
+    color: #ffffff; /* texto branco */
+    padding: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  /* Cabeçalho */
+  header {
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+  /* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Fonte principal */
+  body {
+    font-family: 'Open Dyslexic', Arial, sans-serif;
+    font-size: 18px; /* tamanho maior para melhor leitura */
+    line-height: 1.8; /* espaçamento entre linhas */
+    background-color: #000000; /* fundo preto */
+    color: #ffffff; /* texto branco */
+    padding: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  /* Cabeçalho */
+  header {
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+  
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #ffffff; /* branco */
+  }
+  
+  header .intro {
+    font-size: 1.2rem;
+    color: #ffffff; /* branco */
+  }
+  
+  /* Seções */
+  main section {
+    margin-bottom: 2.5rem;
+    padding: 1rem;
+    background-color: #121212; /* fundo escuro para seções */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  }
+  
+  /* Títulos das seções */
+  main h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #ffffff; /* branco */
+    border-bottom: 2px solid #ffffff; /* linha branca */
+    padding-bottom: 0.3rem;
+  }
+  
+  /* Parágrafos */
+  p {
+    margin-bottom: 1rem;
+    letter-spacing: 0.03em; /* espaçamento entre letras */
+    color: #ffffff; /* branco */
+  }
+  
+  /* Lista */
+  ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+    color: #ffffff; /* branco */
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+  
+  /* Imagem com descrição */
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+  }
+  
+  /* Rodapé */
+  footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #ffffff; /* branco */
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid #333333;
+  }
+  
+  /* Links (se houver) */
+  a {
+    color: #ffffff; /* branco */
+    text-decoration: underline; /* para destacar links */
+  }
+  
+  a:hover,
+  a:focus {
+    text-decoration: none;
+    outline: none;
+  }
+  
+  /* Acessibilidade: foco visível */
+  :focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 2px;
+  }
